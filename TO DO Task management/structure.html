@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management System</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My Task Manager</h1>
+        <p>Organize your day, one task at a time.</p>
+
+        <form id="taskForm">
+            <input id="title" placeholder="Enter task title" required>
+            <textarea id="description"
+                placeholder="Task description"></textarea>
+
+            <select id="priority">
+                <option>Low</option>
+                <option selected>Medium</option>
+                <option>High</option>
+            </select>
+
+            <label for="due_date">Due date</label>
+            <input type="date" id="due_date">
+
+            <button type="submit" id="submitBtn">Add Task</button>
+            <button type="button" id="cancelBtn" hidden>Cancel Edit</button>
+        </form>
+
+        <div class="summary">
+            <span>Total: <b id="total">0</b></span>
+            <span>Completed: <b id="completed">0</b></span>
+            <span>Pending: <b id="pending">0</b></span>
+        </div>
+
+        <h2>My Tasks</h2>
+        <div id="taskList">Loading tasks...</div>
+        <p id="message" role="status"></p>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>

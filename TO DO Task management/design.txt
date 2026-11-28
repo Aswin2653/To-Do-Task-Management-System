@@ -1,0 +1,122 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f8;
+    margin: 0;
+    padding: 25px;
+    color: #252b42;
+}
+
+.container {
+    max-width: 750px;
+    margin: 20px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000012;
+}
+
+h1 {
+    color: #5546d7;
+    margin-bottom: 5px;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+input, textarea, select, button {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5d8e5;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 75px;
+    resize: vertical;
+}
+
+button {
+    background: #5546d7;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.summary {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    background: #f1efff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.task {
+    border: 1px solid #e1e3ec;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.task h3 {
+    margin-top: 0;
+}
+
+.task.done h3 {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.task-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.task-actions button {
+    width: auto;
+    flex: 1;
+    min-width: 85px;
+}
+
+.delete {
+    background: #dc3545;
+}
+
+.edit {
+    background: #e39a20;
+}
+
+.priority {
+    font-weight: bold;
+}
+
+#message {
+    color: #5546d7;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+}
